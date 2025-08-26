@@ -1,0 +1,14 @@
+# macOS cruft
+.DS_Store
+
+# Excel temp/lock files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+
+# Python/CSV exports or generated artifacts
+exports/*
+!exports/.gitkeep
+
+# Office autosave
+*.asd
